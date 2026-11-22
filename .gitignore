@@ -1,8 +1,21 @@
+# Secrets and local config
+.env
+
+# Runtime data (contains real user data, never commit)
+*.db
+*.sqlite3
+*.session
+*.session-journal
+*.log
+
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.env
-*.db
-*.session
+*.py[cod]
+venv/
+.venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
