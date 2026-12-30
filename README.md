@@ -97,3 +97,8 @@ Database tables and the admin account are created automatically on the first run
 
 * `.env`, the database file (`case.db`), and log files are never committed to git.
 * Sensitive credentials (tokens, card numbers, and admin IDs) are strictly loaded from `.env`.
+
+---
+Built by [Hassan Kambakhsh](https://github.com/JangjooProgrammer) at [Jangjoo Labs](https://t.me/JangjooLabs) — one practical AI build every week, taught in Persian on [YouTube](https://www.youtube.com/@JangjooLabs).
+
+
